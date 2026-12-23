@@ -1,8 +1,8 @@
 ---
 include:
-  - board: nice_nano_v2
+  - board: xiao_ble
     shield: sofle_left
-  - board: nice_nano_v2
+  - board: xiao_ble
     shield: sofle_right
-  - board: nice_nano_v2
+  - board: xiao_ble
     shield: settings_reset
